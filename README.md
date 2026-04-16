@@ -8,7 +8,7 @@ Site portfolio personnel construit avec React + Tailwind CSS.
 
 ## 🚀 Live Demo
 [https://portfolio-noblette.vercel.app](https://portfolio-noblette.vercel.app)  
-*(à mettre après le déploiement sur Vercel)*
+
 
 ---
 
